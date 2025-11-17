@@ -26,7 +26,9 @@ import com.wix.reactnativenotifications.core.notification.IPushNotification
 import com.bugsnag.android.Bugsnag
 import expo.modules.ApplicationLifecycleDispatcher
 import chat.rocket.reactnative.networking.SSLPinningTurboPackage;
+import chat.rocket.reactnative.storage.MMKVReaderTurboPackage;
 import chat.rocket.reactnative.notification.CustomPushNotification;
+import com.tencent.mmkv.MMKV;
 
 open class MainApplication : Application(), ReactApplication, INotificationsApplication {
 
@@ -35,7 +37,9 @@ open class MainApplication : Application(), ReactApplication, INotificationsAppl
         override fun getPackages(): List<ReactPackage> =
             PackageList(this).packages.apply {
               add(SSLPinningTurboPackage())
+              add(MMKVReaderTurboPackage())
               add(WatermelonDBJSIPackage())
+              add(SecureStoragePackage())
             }
 
         override fun getJSMainModuleName(): String = "index"
@@ -53,6 +57,9 @@ open class MainApplication : Application(), ReactApplication, INotificationsAppl
     super.onCreate()
     SoLoader.init(this, OpenSourceMergedSoMapping)
     Bugsnag.start(this)
+    
+    // Initialize MMKV before React Native starts
+    MMKV.initialize(this)
 
     if (BuildConfig.IS_NEW_ARCHITECTURE_ENABLED) {
       // If you opted-in for the New Architecture, we load the native entry point for this app.
