@@ -8611,10 +8611,10 @@ expo-keep-awake@~14.1.4:
   resolved "https://registry.yarnpkg.com/expo-keep-awake/-/expo-keep-awake-14.1.4.tgz#80197728563e0e17523e5a606fbd6fbed9639503"
   integrity sha512-wU9qOnosy4+U4z/o4h8W9PjPvcFMfZXrlUoKTMBW7F4pLqhkkP/5G4EviPZixv4XWFMjn1ExQ5rV6BX8GwJsWA==
 
-expo-local-authentication@16.0.3:
-  version "16.0.3"
-  resolved "https://registry.yarnpkg.com/expo-local-authentication/-/expo-local-authentication-16.0.3.tgz#ff1da059ddb864e5f0b6ae193331251f078b02c3"
-  integrity sha512-ZuoJpTj0cp+aM54wOIjXAL2/SSRTTUvbCsmF+VnkNfD8xMbwjdpoFihLfK4UgxxV2dTmeereVayzcZRFO2hUGg==
+expo-local-authentication@17.0.7:
+  version "17.0.7"
+  resolved "https://registry.yarnpkg.com/expo-local-authentication/-/expo-local-authentication-17.0.7.tgz#799239fc817cf8a16ea047c96425ff05ed1e502a"
+  integrity sha512-yRWcgYn/OIwxEDEk7cM7tRjQSHaTp5hpKwzq+g9NmSMJ1etzUzt0yGzkDiOjObj3YqFo0ucyDJ8WfanLhZDtMw==
   dependencies:
     invariant "^2.2.4"
 
